@@ -1,32 +1,40 @@
-# React + TypeScript + Vite
+# NMH Interactive Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A premium, interactive developer portfolio built with React, Vite, TypeScript, and Tailwind CSS, featuring a 3D parallax hero landing page, dynamic bento grids, and fluid-morphing layouts.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Staggered Grid Showcase**: A uniform 21-card layout displaying social links (Facebook, Discord, GitHub, and LinkedIn) with responsive hover micro-animations and smooth platform background reveals.
+- **Scroll-Linked Interactive Header**: A sticky navigation bar that stays hidden on the splash screen and slides smoothly into view once the user scrolls into the "About Me" section.
+- **Morphing Interests Panel**: Interactive, physics-based morphing card layout for hobbies (Music, Photography) with expandable tracklists and custom Polaroid photograph scatter arrays.
+- **Dark Neon-Noir Aesthetics**: Tailored space-navy colors, glowing cyan accents, and refined typography configured via custom Tailwind semantic variables.
+- **Performance Optimized**: Lazy loading, high-performance web animations powered by GSAP and ScrollTrigger, and optimized asset scales (under 1.5MB).
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: React 18+ (Vite)
+- **Styling**: Tailwind CSS
+- **Animation**: GSAP & ScrollTrigger
+- **Icons**: React Icons (Fa, Si)
+- **Build Tool**: Vite (TypeScript)
 
-## Expanding the Oxlint configuration
+## Getting Started
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+2. Run the local development server:
+   ```bash
+   npm run dev
+   ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+3. Build the production package:
+   ```bash
+   npm run build
+   ```
+
+## License
+
+This project is licensed under the MIT License.
