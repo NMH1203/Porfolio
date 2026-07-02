@@ -186,12 +186,12 @@ export function StaggeredGrid({
 
     return (
         <div
-            className={cn("relative overflow-hidden w-full bg-zinc-950", className)}
+            className={cn("relative overflow-hidden w-full bg-canvas", className)}
             style={{
                 '--grid-item-translate': '0px',
             } as React.CSSProperties}
         >
-            <section className="relative w-full h-[100dvh] flex flex-col items-center justify-center bg-zinc-950 overflow-hidden select-none">
+            <section className="relative w-full h-[100dvh] flex flex-col items-center justify-center bg-canvas overflow-hidden select-none">
                 {/* Scroll hint badge */}
                 <div className="absolute top-8 left-1/2 transform -translate-x-1/2 bg-white/5 text-white/70 border border-white/10 px-4 py-2 rounded-full text-xs font-mono tracking-widest flex items-center gap-2 backdrop-blur-md z-30">
                     <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
@@ -206,11 +206,11 @@ export function StaggeredGrid({
                         className="w-full h-full object-cover opacity-90" 
                     />
                     {/* Dark gradient fade at the bottom to transition smoothly to the grid section */}
-                    <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-zinc-950 to-transparent" />
+                    <div className="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-canvas to-transparent" />
                 </div>
 
                 {/* NMH letters (Layer 2) */}
-                <div ref={textRef} className="absolute text font-display uppercase flex content-center text-[clamp(6rem,24vw,20rem)] font-extrabold leading-[0.7] text-white z-10 select-none pointer-events-none">
+                <div ref={textRef} className="absolute text font-display uppercase flex content-center text-[clamp(6rem,24vw,20rem)] font-extrabold leading-[0.7] text-white z-10 select-none pointer-events-none top-[38%] -translate-y-1/2">
                     {splitText(centerText)}
                 </div>
 
@@ -245,7 +245,7 @@ export function StaggeredGrid({
                                                     "relative cursor-pointer overflow-hidden rounded-2xl h-full transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] block",
                                                     isActive
                                                         ? "bg-zinc-900/10 shadow-2xl"
-                                                        : "bg-zinc-950 hover:bg-zinc-900"
+                                                        : "bg-canvas hover:bg-surface-container-low"
                                                 )}
                                                 style={{ width: isActive ? activeWidth : inactiveWidth }}
                                                 onMouseEnter={() => setActiveBento(index)}
@@ -322,7 +322,7 @@ export function StaggeredGrid({
 
                             return (
                                 <figure key={`img-${i}`} data-col={i % 7} className="grid__item m-0 relative z-10 [perspective:800px] will-change-[transform,opacity] group cursor-pointer">
-                                    <div className="grid__item-img w-full h-full [backface-visibility:hidden] will-change-transform rounded-xl overflow-hidden shadow-sm border border-zinc-800 bg-zinc-900 flex items-center justify-center transition-all duration-500 ease-out group-hover:scale-105 group-hover:shadow-xl group-hover:border-transparent">
+                                    <div className="grid__item-img w-full h-full [backface-visibility:hidden] will-change-transform rounded-xl overflow-hidden shadow-sm border border-outline bg-surface-container-low flex items-center justify-center transition-all duration-500 ease-out group-hover:scale-105 group-hover:shadow-xl group-hover:border-transparent">
 
                                         {/* Gradient Overlay for Hover */}
                                         <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/60 to-black backdrop-blur-[1px] opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0" />
