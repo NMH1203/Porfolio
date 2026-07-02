@@ -11,7 +11,7 @@ export default {
         ink: "#18181B",
         steel: "#71717A",
         whisper: "rgba(226, 232, 240, 0.5)",
-        "electric-blue": "#3B82F6",
+        "electric-blue": "#eb816e",
         surface: "#FFFFFF",
         "surface-container-lowest": "#ffffff",
         "surface-container-low": "#f7f3f2",
