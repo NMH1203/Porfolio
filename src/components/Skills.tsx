@@ -87,7 +87,7 @@ export default function Skills() {
                     ETL / ELT Pipelines
                   </span>
                   <span className="font-display text-xl md:text-2xl text-ink font-bold">
-                    Trích xuất, Biến đổi, Tải dữ liệu
+                    Extraction, Transformation, Loading
                   </span>
                 </div>
                 <span className="text-secondary-accent font-mono text-[10px] uppercase tracking-wider mb-1">
@@ -100,7 +100,7 @@ export default function Skills() {
                     API Integration &amp; Logic
                   </span>
                   <span className="font-display text-xl md:text-2xl text-ink font-bold">
-                    Giao tiếp &amp; Lấy dữ liệu dịch vụ
+                    Consuming &amp; Processing Services
                   </span>
                 </div>
                 <span className="text-secondary-accent font-mono text-[10px] uppercase tracking-wider mb-1">
@@ -113,7 +113,7 @@ export default function Skills() {
                     Object-Oriented Programming (OOP)
                   </span>
                   <span className="font-display text-xl md:text-2xl text-ink font-bold">
-                    System Design &amp; Cấu trúc hệ thống
+                    System Design &amp; Architecture
                   </span>
                 </div>
                 <span className="text-secondary-accent font-mono text-[10px] uppercase tracking-wider mb-1">
