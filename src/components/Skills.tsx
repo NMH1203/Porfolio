@@ -64,47 +64,60 @@ export default function Skills() {
           whileInView="visible"
           viewport={{ once: true, margin: '-100px' }}
         >
-          {/* 1. Featured Anchor Card: React & Frontend Architecture */}
+          {/* 1. Featured Anchor Card: Data Engineering & Architecture */}
           <motion.div
             className="md:col-span-8 bento-card whisper-border whisper-shadow flex flex-col justify-between min-h-[500px] text-ink"
             variants={cardVariants}
           >
             <div className="max-w-xl">
               <span className="font-mono text-xs uppercase tracking-widest text-steel mb-6 block">
-                Stack Expertise
+                Core Specialization
               </span>
               <h3 className="font-display text-3xl md:text-5xl text-secondary-accent font-bold tracking-tight mb-8 leading-tight">
-                React &amp; Frontend Architecture.
+                Data Engineering &amp; Architecture.
               </h3>
               <p className="font-body text-base md:text-lg text-steel leading-relaxed mb-12">
-                Building atomic, reusable component libraries with a focus on modern hooks, server components, and optimized state management patterns.
+                Designing robust ingestion pipelines, structured data modeling layers, and programmatic ETL workflows with high architectural precision.
               </p>
             </div>
             <div className="space-y-6 w-full">
               <div className="flex justify-between items-end border-b border-whisper pb-6">
                 <div>
                   <span className="text-[10px] uppercase font-bold text-steel block mb-2 tracking-wider">
-                    State &amp; Context
+                    ETL / ELT Pipelines
                   </span>
                   <span className="font-display text-xl md:text-2xl text-ink font-bold">
-                    Zustand &amp; Redux Toolkit
+                    Trích xuất, Biến đổi, Tải dữ liệu
                   </span>
                 </div>
-                <span className="text-steel font-mono text-[10px] uppercase tracking-wider mb-1">
-                  Global Logic
+                <span className="text-secondary-accent font-mono text-[10px] uppercase tracking-wider mb-1">
+                  Data Flow
                 </span>
               </div>
               <div className="flex justify-between items-end border-b border-whisper pb-6">
                 <div>
                   <span className="text-[10px] uppercase font-bold text-steel block mb-2 tracking-wider">
-                    Logic Architecture
+                    API Integration &amp; Logic
                   </span>
                   <span className="font-display text-xl md:text-2xl text-ink font-bold">
-                    Hooks &amp; Server Components
+                    Giao tiếp &amp; Lấy dữ liệu dịch vụ
                   </span>
                 </div>
-                <span className="text-steel font-mono text-[10px] uppercase tracking-wider mb-1">
-                  React 18+ &amp; Next.js
+                <span className="text-secondary-accent font-mono text-[10px] uppercase tracking-wider mb-1">
+                  System API
+                </span>
+              </div>
+              <div className="flex justify-between items-end border-b border-whisper pb-6">
+                <div>
+                  <span className="text-[10px] uppercase font-bold text-steel block mb-2 tracking-wider">
+                    Object-Oriented Programming (OOP)
+                  </span>
+                  <span className="font-display text-xl md:text-2xl text-ink font-bold">
+                    System Design &amp; Cấu trúc hệ thống
+                  </span>
+                </div>
+                <span className="text-secondary-accent font-mono text-[10px] uppercase tracking-wider mb-1">
+                  OOP Core
                 </span>
               </div>
             </div>
@@ -148,50 +161,54 @@ export default function Skills() {
             </div>
           </motion.div>
 
-          {/* 3. Toolkit Card */}
+          {/* 3. Data Stack & Modeling Card */}
           <motion.div
             className="md:col-span-5 bento-card whisper-border whisper-shadow flex flex-col justify-between text-ink"
             variants={cardVariants}
           >
             <div>
               <span className="font-mono text-xs uppercase tracking-widest text-steel mb-10 block">
-                Development Toolkit
+                Data Stack &amp; Tooling
               </span>
               <div className="grid grid-cols-2 gap-y-10 gap-x-4">
                 <div className="group cursor-pointer">
-                  <p className="font-display text-xl md:text-2xl font-bold tracking-tight mb-1 text-ink">
-                    TypeScript
+                  <p className="font-display text-lg md:text-xl font-bold tracking-tight mb-1 text-ink group-hover:text-secondary-accent transition-colors">
+                    Python &amp; C++
                   </p>
+                  <span className="text-[10px] text-steel font-mono block mb-1">Languages</span>
                   <div className="h-[2px] w-8 bg-electric-blue group-hover:w-full transition-all duration-500 ease-out"></div>
                 </div>
                 <div className="group cursor-pointer">
-                  <p className="font-display text-xl md:text-2xl font-bold tracking-tight mb-1 text-ink">
-                    Next.js
+                  <p className="font-display text-lg md:text-xl font-bold tracking-tight mb-1 text-ink group-hover:text-secondary-accent transition-colors">
+                    SQL &amp; MySQL
                   </p>
+                  <span className="text-[10px] text-steel font-mono block mb-1">Database Queries</span>
                   <div className="h-[2px] w-8 bg-electric-blue group-hover:w-full transition-all duration-500 ease-out"></div>
                 </div>
                 <div className="group cursor-pointer">
-                  <p className="font-display text-xl md:text-2xl font-bold tracking-tight mb-1 text-ink">
-                    Tailwind CSS
+                  <p className="font-display text-lg md:text-xl font-bold tracking-tight mb-1 text-ink group-hover:text-secondary-accent transition-colors">
+                    ERD &amp; Modeling
                   </p>
+                  <span className="text-[10px] text-steel font-mono block mb-1">Normalization &amp; Design</span>
                   <div className="h-[2px] w-8 bg-electric-blue group-hover:w-full transition-all duration-500 ease-out"></div>
                 </div>
                 <div className="group cursor-pointer">
-                  <p className="font-display text-xl md:text-2xl font-bold tracking-tight mb-1 text-ink">
-                    Framer Motion
+                  <p className="font-display text-lg md:text-xl font-bold tracking-tight mb-1 text-ink group-hover:text-secondary-accent transition-colors">
+                    Linux CLI &amp; Git
                   </p>
+                  <span className="text-[10px] text-steel font-mono block mb-1">OS Shell &amp; Versioning</span>
                   <div className="h-[2px] w-8 bg-electric-blue group-hover:w-full transition-all duration-500 ease-out"></div>
                 </div>
               </div>
             </div>
             <div className="pt-12 mt-12 border-t border-ink/5">
               <p className="font-body text-sm text-steel italic">
-                Optimized for Vercel &amp; modern CI/CD deployment.
+                Actively learning Linux shell scripting, normal forms, and schema optimization.
               </p>
             </div>
           </motion.div>
 
-          {/* 4. Systems Card */}
+          {/* 4. Frontend Development Card */}
           <motion.div
             className="md:col-span-7 bg-surface-container-low text-ink rounded-[2.5rem] p-12 whisper-shadow flex flex-col justify-between hover:translate-y-[-4px] transition-transform duration-500 border border-outline"
             variants={cardVariants}
@@ -200,29 +217,32 @@ export default function Skills() {
               <div className="flex items-center gap-6 mb-8">
                 <div className="w-16 h-16 rounded-full border border-secondary-accent/20 flex items-center justify-center">
                   <span className="material-symbols-outlined text-secondary-accent text-3xl">
-                    token
+                    terminal
                   </span>
                 </div>
                 <h3 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-secondary-accent">
-                  Design Systems
+                  Frontend Development
                 </h3>
               </div>
-              <p className="font-body text-base md:text-lg text-white/60 leading-relaxed mb-10 max-w-lg">
-                Building atomic component libraries that bridge the gap between design vision and React implementations. Ensuring scaling consistency and interactive pixel perfection.
+              <p className="font-body text-base md:text-lg text-steel leading-relaxed mb-10 max-w-lg">
+                Building atomic component libraries and high-performance user interfaces using modern web technologies, React state engines, and modular styles.
               </p>
             </div>
             <div className="flex flex-wrap gap-3 mt-4">
-              <span className="px-4 py-2 rounded-full border border-white/10 text-[10px] font-mono uppercase tracking-widest text-white/80">
+              <span className="px-4 py-2 rounded-full border border-white/10 text-[10px] font-mono uppercase tracking-widest text-ink">
+                React 18+
+              </span>
+              <span className="px-4 py-2 rounded-full border border-white/10 text-[10px] font-mono uppercase tracking-widest text-ink">
+                Next.js
+              </span>
+              <span className="px-4 py-2 rounded-full border border-white/10 text-[10px] font-mono uppercase tracking-widest text-ink">
+                TypeScript
+              </span>
+              <span className="px-4 py-2 rounded-full border border-white/10 text-[10px] font-mono uppercase tracking-widest text-ink">
+                Tailwind CSS
+              </span>
+              <span className="px-4 py-2 rounded-full border border-white/10 text-[10px] font-mono uppercase tracking-widest text-ink">
                 Design Tokens
-              </span>
-              <span className="px-4 py-2 rounded-full border border-white/10 text-[10px] font-mono uppercase tracking-widest text-white/80">
-                Storybook
-              </span>
-              <span className="px-4 py-2 rounded-full border border-white/10 text-[10px] font-mono uppercase tracking-widest text-white/80">
-                Tailwind Integration
-              </span>
-              <span className="px-4 py-2 rounded-full border border-white/10 text-[10px] font-mono uppercase tracking-widest text-white/80">
-                Component API Design
               </span>
             </div>
           </motion.div>
