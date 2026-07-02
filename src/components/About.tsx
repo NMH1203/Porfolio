@@ -84,32 +84,6 @@ export default function About() {
               </p>
             </div>
           </div>
-
-          {/* Social Links */}
-          <div className="flex flex-wrap gap-8">
-            <a
-              className="group flex items-center gap-2 text-electric-blue font-bold text-lg hover:text-ink transition-colors duration-300"
-              href="https://github.com"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GitHub
-              <span className="material-symbols-outlined group-hover:translate-x-1 transition-transform duration-300">
-                arrow_forward
-              </span>
-            </a>
-            <a
-              className="group flex items-center gap-2 text-electric-blue font-bold text-lg hover:text-ink transition-colors duration-300"
-              href="https://linkedin.com"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              LinkedIn
-              <span className="material-symbols-outlined group-hover:translate-x-1 transition-transform duration-300">
-                arrow_forward
-              </span>
-            </a>
-          </div>
         </motion.div>
       </div>
     </section>
