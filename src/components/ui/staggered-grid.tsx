@@ -194,7 +194,7 @@ export function StaggeredGrid({
             <section className="relative w-full h-[100dvh] flex flex-col items-center justify-center bg-canvas overflow-hidden select-none">
                 {/* Scroll hint badge */}
                 <div className="absolute top-8 left-1/2 transform -translate-x-1/2 bg-white/5 text-white/70 border border-white/10 px-4 py-2 rounded-full text-xs font-mono tracking-widest flex items-center gap-2 backdrop-blur-md z-30">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span className="w-1.5 h-1.5 rounded-full bg-electric-blue animate-pulse"></span>
                     Scroll down to animate
                 </div>
 

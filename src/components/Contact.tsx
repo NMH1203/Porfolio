@@ -56,7 +56,7 @@ export default function Contact() {
           {/* Email and Phone */}
           <div className="space-y-10">
             <motion.div className="group cursor-pointer" variants={itemVariants}>
-              <span className="font-mono text-[10px] uppercase tracking-widest text-steel block mb-2">
+              <span className="font-mono text-[10px] uppercase tracking-widest text-secondary-accent block mb-2 font-bold">
                 Email
               </span>
               <a
@@ -67,7 +67,7 @@ export default function Contact() {
               </a>
             </motion.div>
             <motion.div className="group cursor-pointer" variants={itemVariants}>
-              <span className="font-mono text-[10px] uppercase tracking-widest text-steel block mb-2">
+              <span className="font-mono text-[10px] uppercase tracking-widest text-secondary-accent block mb-2 font-bold">
                 Phone
               </span>
               <a

@@ -48,7 +48,7 @@ export default function Skills() {
           viewport={{ once: true, margin: '-100px' }}
           transition={{ duration: 0.6 }}
         >
-          <span className="font-mono text-xs uppercase tracking-widest text-steel mb-2 block">
+          <span className="font-mono text-xs uppercase tracking-widest text-secondary-accent mb-2 block">
             Capabilities
           </span>
           <h2 className="font-display text-4xl md:text-5xl lg:text-6xl text-ink font-bold tracking-tight">
@@ -73,7 +73,7 @@ export default function Skills() {
               <span className="font-mono text-xs uppercase tracking-widest text-steel mb-6 block">
                 Stack Expertise
               </span>
-              <h3 className="font-display text-3xl md:text-5xl text-ink font-bold tracking-tight mb-8 leading-tight">
+              <h3 className="font-display text-3xl md:text-5xl text-secondary-accent font-bold tracking-tight mb-8 leading-tight">
                 React &amp; Frontend Architecture.
               </h3>
               <p className="font-body text-base md:text-lg text-steel leading-relaxed mb-12">
@@ -162,25 +162,25 @@ export default function Skills() {
                   <p className="font-display text-xl md:text-2xl font-bold tracking-tight mb-1 text-ink">
                     TypeScript
                   </p>
-                  <div className="h-[2px] w-8 bg-blue-500 group-hover:w-full transition-all duration-500 ease-out"></div>
+                  <div className="h-[2px] w-8 bg-electric-blue group-hover:w-full transition-all duration-500 ease-out"></div>
                 </div>
                 <div className="group cursor-pointer">
                   <p className="font-display text-xl md:text-2xl font-bold tracking-tight mb-1 text-ink">
                     Next.js
                   </p>
-                  <div className="h-[2px] w-8 bg-ink group-hover:w-full transition-all duration-500 ease-out"></div>
+                  <div className="h-[2px] w-8 bg-electric-blue group-hover:w-full transition-all duration-500 ease-out"></div>
                 </div>
                 <div className="group cursor-pointer">
                   <p className="font-display text-xl md:text-2xl font-bold tracking-tight mb-1 text-ink">
                     Tailwind CSS
                   </p>
-                  <div className="h-[2px] w-8 bg-sky-400 group-hover:w-full transition-all duration-500 ease-out"></div>
+                  <div className="h-[2px] w-8 bg-electric-blue group-hover:w-full transition-all duration-500 ease-out"></div>
                 </div>
                 <div className="group cursor-pointer">
                   <p className="font-display text-xl md:text-2xl font-bold tracking-tight mb-1 text-ink">
                     Framer Motion
                   </p>
-                  <div className="h-[2px] w-8 bg-purple-500 group-hover:w-full transition-all duration-500 ease-out"></div>
+                  <div className="h-[2px] w-8 bg-electric-blue group-hover:w-full transition-all duration-500 ease-out"></div>
                 </div>
               </div>
             </div>
@@ -193,17 +193,17 @@ export default function Skills() {
 
           {/* 4. Systems Card */}
           <motion.div
-            className="md:col-span-7 bg-ink text-white rounded-[2.5rem] p-12 whisper-shadow flex flex-col justify-between hover:translate-y-[-4px] transition-transform duration-500"
+            className="md:col-span-7 bg-surface-container-low text-ink rounded-[2.5rem] p-12 whisper-shadow flex flex-col justify-between hover:translate-y-[-4px] transition-transform duration-500 border border-outline"
             variants={cardVariants}
           >
             <div>
               <div className="flex items-center gap-6 mb-8">
-                <div className="w-16 h-16 rounded-full border border-white/20 flex items-center justify-center">
-                  <span className="material-symbols-outlined text-white text-3xl">
+                <div className="w-16 h-16 rounded-full border border-secondary-accent/20 flex items-center justify-center">
+                  <span className="material-symbols-outlined text-secondary-accent text-3xl">
                     token
                   </span>
                 </div>
-                <h3 className="font-display text-3xl md:text-4xl font-bold tracking-tight">
+                <h3 className="font-display text-3xl md:text-4xl font-bold tracking-tight text-secondary-accent">
                   Design Systems
                 </h3>
               </div>

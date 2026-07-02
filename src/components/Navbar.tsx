@@ -89,7 +89,7 @@ export default function Navbar() {
             const contactEl = document.getElementById('contact');
             contactEl?.scrollIntoView({ behavior: 'smooth' });
           }}
-          className="bg-ink text-white px-8 py-3 rounded-full font-body text-sm uppercase tracking-widest active:scale-95 hover:bg-electric-blue transition-all duration-300"
+          className="bg-secondary-accent text-canvas px-8 py-3 rounded-full font-body text-sm uppercase tracking-widest active:scale-95 hover:bg-white hover:text-canvas transition-all duration-300 font-bold"
         >
           Hire Me
         </button>

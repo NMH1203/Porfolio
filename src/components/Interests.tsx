@@ -25,7 +25,7 @@ export default function Interests() {
           viewport={{ once: true, margin: '-100px' }}
           transition={{ duration: 0.6 }}
         >
-          <span className="font-mono text-xs uppercase tracking-widest text-steel mb-2 block">
+          <span className="font-mono text-xs uppercase tracking-widest text-secondary-accent mb-2 block">
             Life &amp; Philosophy
           </span>
           <h2 className="font-display text-4xl md:text-5xl lg:text-6xl text-ink font-bold tracking-tight">
@@ -59,7 +59,7 @@ export default function Interests() {
             
             {/* Color Overlay */}
             <div className={`absolute inset-0 z-10 transition-colors duration-500 ${
-              hoveredBlock === 'music' ? 'bg-ink/60' : 'bg-ink/40'
+              hoveredBlock === 'music' ? 'bg-black/60' : 'bg-black/40'
             }`}></div>
 
             {/* Content */}
@@ -108,7 +108,7 @@ export default function Interests() {
           <div
             onMouseEnter={() => setHoveredBlock('photography')}
             onMouseLeave={() => setHoveredBlock('none')}
-            className={`relative overflow-hidden rounded-[2.5rem] cursor-pointer h-full transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col justify-end bg-white ${
+            className={`relative overflow-hidden rounded-[2.5rem] cursor-pointer h-full transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] flex flex-col justify-end bg-canvas ${
               hoveredBlock === 'photography'
                 ? 'flex-[3] md:flex-[2.5]'
                 : hoveredBlock === 'music'
@@ -127,7 +127,7 @@ export default function Interests() {
             
             {/* Color Overlay */}
             <div className={`absolute inset-0 z-10 transition-colors duration-500 ${
-              hoveredBlock === 'photography' ? 'bg-ink/15' : 'bg-ink/35'
+              hoveredBlock === 'photography' ? 'bg-black/15' : 'bg-black/35'
             }`}></div>
 
             {/* Image Scatter Component on Hover */}

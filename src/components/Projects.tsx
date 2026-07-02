@@ -74,7 +74,7 @@ export default function Projects() {
           viewport={{ once: true, margin: '-100px' }}
           transition={{ duration: 0.6 }}
         >
-          <span className="font-mono text-xs uppercase tracking-widest text-steel mb-2 block">
+          <span className="font-mono text-xs uppercase tracking-widest text-secondary-accent mb-2 block">
             Selected Work
           </span>
           <h2 className="font-display text-4xl md:text-5xl lg:text-6xl text-ink font-bold tracking-tight">
@@ -93,7 +93,7 @@ export default function Projects() {
           {PROJECTS.map((project, index) => (
             <motion.div
               key={index}
-              className="md:col-span-6 h-[400px] md:h-[500px] rounded-[2.5rem] bg-ink text-white overflow-hidden relative group whisper-shadow cursor-pointer border border-ink/10"
+              className="md:col-span-6 h-[400px] md:h-[500px] rounded-[2.5rem] bg-canvas text-white overflow-hidden relative group whisper-shadow cursor-pointer border border-outline"
               variants={cardVariants}
             >
               {/* Image Container with Zoom Effect */}
@@ -111,7 +111,7 @@ export default function Projects() {
 
               {/* Card Content */}
               <div className="absolute inset-0 z-20 p-10 flex flex-col justify-end items-start">
-                <span className="font-mono text-[10px] uppercase tracking-widest text-white/60 mb-2 block">
+                <span className="font-mono text-[10px] uppercase tracking-widest text-secondary-accent mb-2 block font-bold">
                   {project.category}
                 </span>
                 <h4 className="font-display text-3xl md:text-4xl font-bold mb-6 tracking-tight">

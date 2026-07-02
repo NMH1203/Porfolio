@@ -39,7 +39,7 @@ export default function About() {
           viewport={{ once: true, margin: '-100px' }}
           transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] as const }}
         >
-          <span className="font-mono text-xs uppercase tracking-widest text-steel mb-4 block">
+          <span className="font-mono text-xs uppercase tracking-widest text-secondary-accent mb-4 block">
             Introduction
           </span>
           <h2 className="font-display text-4xl md:text-5xl lg:text-6xl text-ink font-bold tracking-tight mb-8 leading-[1.1]">
