@@ -60,7 +60,7 @@ export default function Projects() {
     >
       {/* Background Watermark */}
       <div className="absolute -top-10 left-safe-margin pointer-events-none select-none">
-        <span className="text-[14vw] font-display font-extrabold text-ink/[0.02] leading-none block">
+        <span className="text-[14vw] font-display font-extrabold text-steel/[0.08] leading-none block">
           Projects
         </span>
       </div>

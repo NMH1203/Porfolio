@@ -66,7 +66,7 @@ export default function Skills() {
         >
           {/* 1. Featured Anchor Card: React & Frontend Architecture */}
           <motion.div
-            className="md:col-span-8 bento-card whisper-border whisper-shadow flex flex-col justify-between min-h-[500px]"
+            className="md:col-span-8 bento-card whisper-border whisper-shadow flex flex-col justify-between min-h-[500px] text-ink"
             variants={cardVariants}
           >
             <div className="max-w-xl">
@@ -112,7 +112,7 @@ export default function Skills() {
 
           {/* 2. Languages Card */}
           <motion.div
-            className="md:col-span-4 bg-surface-container-low rounded-[2.5rem] p-10 whisper-border whisper-shadow flex flex-col justify-between md:translate-y-12 transition-transform duration-500 hover:translate-y-10"
+            className="md:col-span-4 bg-surface-container-low rounded-[2.5rem] p-10 whisper-border whisper-shadow flex flex-col justify-between md:translate-y-12 transition-transform duration-500 hover:translate-y-10 text-ink border border-outline"
             variants={cardVariants}
           >
             <div>
@@ -150,7 +150,7 @@ export default function Skills() {
 
           {/* 3. Toolkit Card */}
           <motion.div
-            className="md:col-span-5 bento-card whisper-border whisper-shadow flex flex-col justify-between"
+            className="md:col-span-5 bento-card whisper-border whisper-shadow flex flex-col justify-between text-ink"
             variants={cardVariants}
           >
             <div>
