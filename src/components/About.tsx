@@ -31,23 +31,59 @@ export default function About() {
           </div>
         </motion.div>
 
-        {/* Right Side: Copy & Links */}
+        {/* Right Side: Copy & 4-Part Grid */}
         <motion.div
-          className="md:col-span-7 flex flex-col justify-center"
+          className="md:col-span-7 flex flex-col justify-center text-ink"
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
           transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] as const }}
         >
           <span className="font-mono text-xs uppercase tracking-widest text-secondary-accent mb-4 block">
-            Introduction
+            Profile / Tech Journey
           </span>
-          <h2 className="font-display text-4xl md:text-5xl lg:text-6xl text-ink font-bold tracking-tight mb-8 leading-[1.1]">
-            Crafting digital experiences with clinical precision.
+          <h2 className="font-display text-4xl md:text-5xl lg:text-6xl text-ink font-bold tracking-tight mb-2 leading-[1.1]">
+            Nguyễn Minh Hoàng
           </h2>
-          <p className="font-body text-lg md:text-xl text-steel leading-relaxed max-w-2xl mb-12">
-            As a multidisciplinary designer and developer, I bridge the gap between aesthetic gallery-grade visuals and functional engineering. My work focuses on minimalist-experimental UI/UX and high-performance frontend systems.
-          </p>
+          <span className="font-mono text-xs text-steel uppercase tracking-widest mb-10 block">
+            Computer Science &amp; ICT Student // Data Engineering Focus
+          </span>
+
+          {/* 4-Part Journey Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-10 mb-12">
+            <div>
+              <span className="font-mono text-[10px] uppercase tracking-widest text-secondary-accent block mb-2 font-bold">
+                01 // Journey to Technology
+              </span>
+              <p className="font-body text-sm text-steel leading-relaxed">
+                Started in Computer Science &amp; ICT, building a solid foundation in programming paradigms (C++, Java), Linux operating systems, and system workflows.
+              </p>
+            </div>
+            <div>
+              <span className="font-mono text-[10px] uppercase tracking-widest text-secondary-accent block mb-2 font-bold">
+                02 // Turning Point in Data Engineering
+              </span>
+              <p className="font-body text-sm text-steel leading-relaxed">
+                Realized a passion for high-throughput architecture rather than front-facing views, shifting focus to ETL pipeline construction, databases (MySQL), and managing data warehouses.
+              </p>
+            </div>
+            <div>
+              <span className="font-mono text-[10px] uppercase tracking-widest text-secondary-accent block mb-2 font-bold">
+                03 // Soft Skills &amp; Work Ethic
+              </span>
+              <p className="font-body text-sm text-steel leading-relaxed">
+                High discipline, analytical problem-solving, structured documentation, and collaborative team communication.
+              </p>
+            </div>
+            <div>
+              <span className="font-mono text-[10px] uppercase tracking-widest text-secondary-accent block mb-2 font-bold">
+                04 // Current Goals
+              </span>
+              <p className="font-body text-sm text-steel leading-relaxed">
+                Designing robust, real-time data ingestion architectures, master-level query optimization, and active system scaling.
+              </p>
+            </div>
+          </div>
 
           {/* Social Links */}
           <div className="flex flex-wrap gap-8">
